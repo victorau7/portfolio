@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Victor Matos — Suporte Técnico e Infraestrutura de TI</title>
+<meta name="description" content="Portfólio pessoal de um analista de suporte técnico e engenheiro da computação, em página única escura com destaque amarelo. Tem apresentação, projetos com filtro, skills em abas, linha do tempo da carreira e contatos. Parecido com portfólios de desenvolvedor de uma página só.">
+<meta property="og:title" content="Victor Matos — Suporte Técnico e Infraestrutura de TI">
+<meta property="og:description" content="Portfólio pessoal de um analista de suporte técnico e engenheiro da computação, em página única escura com destaque amarelo. Tem apresentação, projetos com filtro, skills em abas, linha do tempo da carreira e contatos. Parecido com portfólios de desenvolvedor de uma página só.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🛠️%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#0B0E13;--s:#121720;--s2:#18202C;--ln:#232B38;--tx:#E8ECF2;--mu:#8D97A8;--ac:#FFC21A;--on:#0B0E13;--ok:#3DDC84;--er:#FF5C5C;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0E13;--s:#121720;--s2:#18202C;--ln:#232B38;--tx:#E8ECF2;--mu:#8D97A8;--ac:#FFC21A;--on:#0B0E13}}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F1F2F4;--s:#fff;--s2:#E8EAEE;--ln:#D5D9E0;--tx:#0B0E13;--mu:#566070;--ac:#1F4FD8;--on:#fff}}
+:root[data-theme="dark"]{--bg:#0B0E13;--s:#121720;--s2:#18202C;--ln:#232B38;--tx:#E8ECF2;--mu:#8D97A8;--ac:#FFC21A;--on:#0B0E13}
+:root[data-theme="light"]{--bg:#F1F2F4;--s:#fff;--s2:#E8EAEE;--ln:#D5D9E0;--tx:#0B0E13;--mu:#566070;--ac:#1F4FD8;--on:#fff}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 28px}
+.mono,.lb{font-family:'JetBrains Mono',monospace}
+.lb{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:0 0 14px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:20px}
+.ac{color:var(--ac)}.mu{color:var(--mu)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:500 16px 'JetBrains Mono',monospace;text-decoration:none}
+nav{display:flex;gap:26px;font-size:15px}nav a{text-decoration:none;color:var(--mu)}nav a:hover{color:var(--tx)}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid var(--ac);background:var(--ac);color:var(--on)}
+.btn.o{background:transparent;color:var(--tx);border-color:var(--ln)}.btn.o:hover{border-color:var(--ac)}
+.btn.sm{padding:9px 16px;font-size:14px}
+@media(max-width:760px){nav{display:none}}
+.hero{padding:72px 0 56px}
+.hero .w{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero h1{font-size:clamp(52px,10vw,120px);letter-spacing:-.03em}
+.hero p.lead{font-size:20px;max-width:560px;color:var(--mu);margin:24px 0 32px}
+.id{flex:0 1 340px;width:100%;background:var(--s);border:1px solid var(--ln);border-radius:14px;padding:14px}
+.id img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.id dl{margin:14px 4px 4px;font:400 13px/1.9 'JetBrains Mono',monospace}.id dt{display:inline;color:var(--mu)}.id dd{display:inline;margin:0 0 0 6px}.id div{border-top:1px dashed var(--ln)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:56px;width:100%}
+.stat{background:var(--s);border:1px solid var(--ln);border-radius:12px;padding:20px 22px}
+.stat b{display:block;font:700 40px/1 'Space Grotesk',sans-serif;color:var(--ac)}.stat span{font-size:14px;color:var(--mu)}
+.mq{overflow:hidden;border-block:1px solid var(--ln);background:var(--s);padding:16px 0;font:500 14px 'JetBrains Mono',monospace;letter-spacing:.1em;white-space:nowrap}
+.mq div{display:flex;gap:36px;width:max-content;animation:mv 40s linear infinite}
+@keyframes mv{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}html{scroll-behavior:auto}}
+section{padding:96px 0}
+.two{display:flex;flex-wrap:wrap;gap:40px 64px}.two>*{flex:1 1 380px}
+.about p{font-size:19px;margin:0 0 18px}
+.pill{display:inline-block;border:1px solid var(--ln);border-radius:999px;padding:6px 14px;font-size:14px;margin:0 8px 8px 0;background:var(--s)}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 32px}
+.fl button,.tabs button{font:500 14px 'JetBrains Mono',monospace;color:var(--mu);background:transparent;border:1px solid var(--ln);border-radius:8px;padding:10px 16px;cursor:pointer}
+.fl button[aria-pressed="true"],.tabs button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.card{background:var(--s);border:1px solid var(--ln);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{border-color:var(--ac)}
+.full{grid-column:1/-1}.wide{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.wide .vis{flex:1.4 1 420px}.wide .bd{flex:1 1 320px}
+.vis{background:var(--s2);padding:20px;display:flex;gap:14px;align-items:center;justify-content:center;min-height:240px;flex-wrap:wrap}
+.win{flex:1 1 220px;min-width:0;border:1px solid var(--ln);border-radius:10px;overflow:hidden;background:var(--bg)}
+.win i{display:block;height:20px;background:var(--bg);border-bottom:1px solid var(--ln);background-image:radial-gradient(circle,var(--mu) 2px,transparent 2.5px);background-size:14px 20px;background-repeat:repeat-x;background-position:8px 0;width:100%;opacity:.8}
+.win img{display:block;width:100%;height:auto}
+.ph{width:210px;max-width:100%;border:6px solid #000;border-radius:26px;overflow:hidden}.ph img{display:block;width:100%}
+.bd{padding:26px}.bd h3{font-size:26px;margin:6px 0 10px}.bd p{margin:0 0 14px;color:var(--mu);font-size:16px}
+.bd ul{margin:0 0 16px;padding-left:18px;color:var(--mu);font-size:15px}
+.sl{font:500 12px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--tx);margin:16px 0 6px}.cols{columns:2 320px;column-gap:36px}.cols li{break-inside:avoid;margin-bottom:4px}.tg{font:400 12px 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ac)}
+.ch{display:inline-block;font:400 12.5px 'JetBrains Mono',monospace;border:1px solid var(--ln);border-radius:6px;padding:3px 9px;margin:0 6px 6px 0;color:var(--mu)}
+.bd a.l{font-weight:600;color:var(--ac);margin-right:16px}
+.pg{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;width:100%;max-width:340px}.pg b{aspect-ratio:1;border-radius:5px;background:var(--ok)}.pg b.w{background:var(--ac)}.pg b.e{background:var(--er)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.pn .ch{font-size:15px;padding:10px 16px;border-radius:8px;color:var(--tx);background:var(--s);margin:0 10px 10px 0}
+.tl{border-left:1px solid var(--ln);margin:32px 0 0 6px;padding-left:32px}
+.it{position:relative;padding-bottom:40px}.it::before{content:"";position:absolute;left:-38px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--ac)}
+.it .d{font:500 13px 'JetBrains Mono',monospace;color:var(--ac)}.it h3{font-size:24px;margin:4px 0 2px}.it ul{margin:10px 0 0;padding-left:18px;color:var(--mu)}
+.cta{background:var(--s);border-top:1px solid var(--ln)}
+.cta h2{font-size:clamp(40px,7vw,84px)}
+footer{padding:28px 0;border-top:1px solid var(--ln);font:400 13px 'JetBrains Mono',monospace;color:var(--mu)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#inicio"><span class="ac">~/</span>victor.matos</a>
+<nav><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#skills">Competências</a><a href="#jornada">Jornada</a></nav>
+<a class="btn sm" href="#contato">Contato</a></div></header>
+
+<main>
+<div class="hero" id="inicio"><div class="w">
+<div style="flex:1 1 460px">
+<p class="lb">Suporte Técnico · Infraestrutura de TI · Service Desk · Engenharia da Computação</p>
+<h1>Victor<br>Matos<span class="ac">.</span></h1>
+<p class="lead">Profissional de TI com experiência em suporte técnico presencial e remoto, infraestrutura, gestão de ativos e atendimento a ambientes operacionais. Atuo na identificação e resolução de incidentes, na configuração de equipamentos e no suporte aos usuários, buscando manter a disponibilidade dos recursos tecnológicos e a continuidade das operações.</p>
+<a class="btn" href="#projetos">Ver projetos</a> <a class="btn o" href="#contato">Entrar em contato</a> <a class="btn o" data-cv href="assets/Curriculo_Victor_Augusto.pdf" download="Curriculo_Victor_Augusto.pdf">Baixar currículo (PDF) ↓</a>
+</div>
+<div class="id"><img src="assets/img/foto.jpg" alt="Retrato de Victor Matos">
+<dl><div><dt>cargo:</dt><dd>Analista de Suporte Técnico II</dd></div><div><dt>empresa:</dt><dd>Mercado Livre</dd></div><div><dt>formação:</dt><dd>Eng. da Computação</dd></div><div><dt>base:</dt><dd>Vitória, ES</dd></div></dl></div>
+<div class="stats">
+<div class="stat"><b>300+</b><span>ativos de TI acompanhados</span></div>
+<div class="stat"><b>80+</b><span>impressoras monitoradas por plataforma de gerenciamento</span></div>
+<div class="stat"><b>2h30 · 7h48</b><span>SLAs operacionais de resposta e de resolução de chamados</span></div>
+</div></div></div>
+
+<div class="mq" aria-hidden="true"><div id="mq"><span>SUPORTE TÉCNICO</span><span class="ac">/</span><span>SERVICE DESK</span><span class="ac">/</span><span>INFRAESTRUTURA DE TI</span><span class="ac">/</span><span>REDES</span><span class="ac">/</span><span>GESTÃO DE ATIVOS</span><span class="ac">/</span><span>JIRA SUPPORT</span><span class="ac">/</span></div></div>
+
+<section id="sobre"><div class="w about">
+<p class="lb">01 / Sobre</p><h2>Tecnologia aplicada à resolução de problemas.</h2>
+<div class="two"><div>
+<p>Sou graduado em Engenharia da Computação pela Faculdade Multivix e tenho experiência em suporte técnico, Service Desk e infraestrutura de TI, atuando em ambientes corporativos e operações logísticas.</p>
+<p>Minha experiência envolve diagnóstico e resolução de incidentes, instalação e configuração de sistemas, manutenção de computadores e periféricos, suporte a impressoras térmicas e coletores de dados, além do acompanhamento de chamados e do controle de ativos tecnológicos.</p>
+<p>Também desenvolvo soluções com HTML, CSS e JavaScript, aplicando programação para criar ferramentas que automatizam processos, organizam informações e facilitam o dia a dia.</p>
+<p>Tenho perfil analítico, boa comunicação, facilidade de aprendizado e foco na resolução de problemas.</p></div>
+<div><p class="mu" style="font-size:15px;margin-bottom:12px">Como eu trabalho</p>
+<span class="pill">Comunicação clara e atendimento ao usuário</span><span class="pill">Análise e resolução de incidentes</span><span class="pill">Organização e acompanhamento de chamados</span><span class="pill">Proatividade e senso de responsabilidade</span><span class="pill">Aprendizado contínuo e melhoria de processos</span>
+<p class="mu" style="font-size:15px;margin:20px 0 12px">Idiomas</p><span class="pill">Português: nativo</span><span class="pill">Inglês: intermediário B3 (em andamento)</span></div></div>
+</div></section>
+
+<section id="projetos" style="padding-top:0"><div class="w">
+<p class="lb">02 / Projetos</p><h2>Soluções desenvolvidas na prática.</h2>
+<div class="fl"><button data-f="all" aria-pressed="true">Todos</button><button data-f="web" aria-pressed="false">Web</button><button data-f="infra" aria-pressed="false">Infra e suporte</button></div>
+<div class="grid">
+<article class="card full" data-c="infra"><div class="vis"><div class="win"><i></i><img src="assets/img/monitor-painel.jpg" alt="Painel do monitor de impressoras com a contagem de equipamentos por status"></div><div class="win"><i></i><img src="assets/img/monitor-uso.jpg" alt="Tela de registro de utilização e devolução de impressoras"></div><div class="win"><i></i><img src="assets/img/monitor-relatorio.jpg" alt="Tela de geração de relatório e histórico compartilhado"></div></div>
+<div class="bd"><span class="tg">Projeto interno · Mercado Livre</span><h3>Monitor de Impressoras</h3><p>Plataforma web para centralizar o acompanhamento e o controle das impressoras usadas na operação logística. Foi criada para dar mais visibilidade aos equipamentos, organizar os registros de utilização e facilitar o gerenciamento compartilhado entre os usuários.</p>
+<p class="sl">Principais funcionalidades</p><ul class="cols"><li>Dashboard com indicadores e status dos equipamentos.</li><li>Cadastro e gerenciamento de impressoras.</li><li>Importação e exportação de inventário por CSV.</li><li>Registro de utilização e devolução por colaborador e área.</li><li>Histórico compartilhado de movimentações.</li><li>Relatórios por período.</li><li>Bloqueio de relatórios quando existem equipamentos utilizados sem registro de devolução.</li><li>Interface com modo claro e escuro.</li></ul>
+<p class="sl">Competências aplicadas</p><span class="ch">Desenvolvimento web</span><span class="ch">Lógica de programação</span><span class="ch">Organização de dados</span><span class="ch">Automação de processos</span>
+<p style="font-size:13px;margin:10px 0 0">Projeto de uso interno, sem disponibilização pública. Informações de colaboradores são ocultadas nas demonstrações.</p></div></article>
+
+<article class="card wide" data-c="web"><div class="vis"><div class="win"><i></i><img src="assets/img/financeiro-1.jpg" alt="Tela de visão geral do Meu Financeiro"></div><div class="win"><i></i><img src="assets/img/financeiro-2.jpg" alt="Gráficos de fluxo de caixa e despesas do Meu Financeiro"></div></div>
+<div class="bd"><span class="tg">Aplicação web · PWA</span><h3>Meu Financeiro</h3><p>Aplicação pessoal de controle financeiro em HTML, CSS e JavaScript puro. Permite acompanhar receitas, despesas e projeções em uma interface adaptada para dispositivos móveis.</p>
+<p class="sl">Principais funcionalidades</p><ul class=""><li>Controle de receitas e despesas.</li><li>Projeção de saldo e fluxo de caixa.</li><li>Despesas organizadas por categoria.</li><li>Agenda de pagamentos e alertas.</li><li>Metas financeiras.</li><li>Registro por linguagem natural e microfone.</li><li>Funcionamento offline e armazenamento local.</li><li>Backup dos dados.</li></ul>
+<span class="ch">HTML</span><span class="ch">CSS</span><span class="ch">JavaScript</span><span class="ch">PWA</span><br><a class="l" href="https://github.com/victorau7/My_financial_assistant">Código-fonte no GitHub ↗</a></div></article>
+
+<article class="card" data-c="web"><div class="vis"><div class="ph"><img src="assets/img/kasa.jpg" alt="Cartão de visitas digital da Kasa Imóveis"></div></div>
+<div class="bd"><span class="tg">Projeto para cliente · Kasa Imóveis</span><h3>Cartão de Visitas Digital</h3><p>Página digital de apresentação comercial para facilitar o contato entre a empresa e seus clientes.</p>
+<p class="sl">Principais funcionalidades</p><ul class=""><li>Acesso rápido a WhatsApp, telefone e e-mail.</li><li>Integração com Instagram e site.</li><li>Exibição do endereço comercial.</li><li>Opção para salvar o contato na agenda.</li><li>Interface responsiva para dispositivos móveis.</li></ul>
+<span class="ch">HTML</span><span class="ch">CSS</span><span class="ch">JavaScript</span><br><a class="l" href="https://cartao-de-visitas-kasa-imoveis.vercel.app">Demonstração online ↗</a><a class="l" href="https://github.com/victorau7/Cart-o-de-visitas-KASAIM-VEIS">GitHub ↗</a></div></article>
+</div></div></section>
+
+<section id="skills" style="background:var(--s);border-block:1px solid var(--ln)"><div class="w">
+<p class="lb">03 / Competências técnicas</p><h2>Conhecimentos e ferramentas.</h2>
+<div class="tabs"><button data-t="a" aria-pressed="true">Suporte e Service Desk</button><button data-t="b" aria-pressed="false">Infraestrutura de TI</button><button data-t="c" aria-pressed="false">Ferramentas</button><button data-t="d" aria-pressed="false">Desenvolvimento</button></div>
+<div class="pn" data-p="a"><span class="ch">Suporte presencial e remoto</span><span class="ch">Atendimento e orientação aos usuários</span><span class="ch">Diagnóstico e resolução de incidentes</span><span class="ch">Gestão e acompanhamento de chamados</span><span class="ch">Instalação e configuração de sistemas</span><span class="ch">Manutenção preventiva e corretiva de computadores</span><span class="ch">Suporte a impressoras térmicas e periféricos</span></div>
+<div class="pn" data-p="b" hidden><span class="ch">Gestão e inventário de ativos tecnológicos</span><span class="ch">Configuração de notebooks e coletores de dados</span><span class="ch">Diagnóstico básico de conectividade e redes</span><span class="ch">Suporte a equipamentos e infraestrutura operacional</span><span class="ch">Configuração e manutenção de impressoras Zebra</span></div>
+<div class="pn" data-p="c" hidden><span class="ch">Jira Support</span><span class="ch">AnyDesk</span><span class="ch">HopToDesk</span></div>
+<div class="pn" data-p="d" hidden><span class="ch">HTML</span><span class="ch">CSS</span><span class="ch">JavaScript</span><span class="ch">GitHub</span><span class="ch">Aplicações web e PWA</span><span class="ch">Automação de processos com soluções próprias</span></div>
+</div></section>
+
+<section id="jornada"><div class="w">
+<p class="lb">04 / Jornada profissional</p><h2>Experiência construída na prática.</h2>
+<div class="tl">
+<div class="it"><span class="d">JUL/2025 — ATUAL</span><h3>Analista de Suporte Técnico II</h3><span class="mu">Mercado Livre | Randstad</span><ul class=""><li>Suporte técnico presencial aos usuários e às operações logísticas.</li><li>Gestão e acompanhamento de mais de 300 ativos de TI: coletores de dados, notebooks, impressoras e periféricos.</li><li>Configuração, diagnóstico e manutenção de equipamentos.</li><li>Acompanhamento de chamados técnicos pelo Jira Support.</li><li>Monitoramento de mais de 80 impressoras por plataforma de gerenciamento.</li><li>Participação na abertura das unidades de Serra e Cariacica: configuração de equipamentos, bases de carregamento, fornecedores de rede e organização do ambiente.</li><li>Atuação em ambiente com SLAs operacionais de até 2h30 para resposta e 7h48 para resolução de chamados.</li></ul></div>
+<div class="it"><span class="d">SET/2024 — FEV/2025</span><h3>Técnico de Suporte</h3><span class="mu">Amura Sistemas</span><ul class=""><li>Atendimento remoto a usuários por AnyDesk e HopToDesk.</li><li>Instalação e configuração de sistemas proprietários nos computadores dos clientes.</li><li>Diagnóstico e resolução de falhas relacionadas ao software.</li><li>Instalação e configuração de impressoras e periféricos.</li><li>Orientação aos usuários durante o uso dos sistemas.</li></ul></div>
+<div class="it"><span class="d">OUT/2023 — JUN/2024</span><h3>Vendedor</h3><span class="mu">Kings Sneakers</span><ul class=""><li>Atendimento ao cliente e suporte durante o processo de compra.</li><li>Acompanhamento de metas comerciais e controle de estoque.</li><li>Desenvolvimento de habilidades de comunicação e negociação.</li></ul></div>
+<div class="it"><span class="d">MAR/2022 — JUL/2023</span><h3>Auxiliar Administrativo / Suporte Interno</h3><span class="mu">Kasa Imóveis</span><ul class=""><li>Suporte técnico interno aos colaboradores.</li><li>Manutenção básica de computadores e apoio à rede interna.</li><li>Suporte às atividades administrativas da empresa.</li></ul></div>
+<div class="it" style="padding-bottom:0"><span class="d">FORMAÇÃO ACADÊMICA</span><h3>Engenharia da Computação</h3><span class="mu">Faculdade Multivix, Vitória/ES · Graduado</span><ul class=""><li>Cursos complementares: JavaScript e HTML (Alura) e Hardware e Robótica (Microcamp).</li><li>Inglês: intermediário B3, Yes Idiomas (em andamento).</li></ul></div>
+</div></div></section>
+
+<section class="cta" id="contato"><div class="w">
+<p class="lb">05 / Contato</p><h2>Vamos construir<br>soluções juntos<span class="ac">?</span></h2>
+<p class="mu" style="max-width:620px;margin:0 0 12px">Estou aberto a oportunidades em Suporte Técnico, Service Desk, Infraestrutura de TI e Tecnologia da Informação.</p>
+<p class="mu" style="max-width:620px;margin:0 0 32px">Se você procura um profissional comprometido, com experiência prática em suporte, facilidade para aprender e interesse em desenvolver soluções, será um prazer conversar.</p>
+<div class="card" style="max-width:620px;padding:22px 26px;margin:0 0 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between"><div><strong style="font-family:'Space Grotesk',sans-serif;font-size:20px">Currículo completo</strong><div class="mu" style="font-size:15px">Versão atualizada em PDF, com experiência, competências e formação.</div></div><a class="btn" data-cv href="assets/Curriculo_Victor_Augusto.pdf" download="Curriculo_Victor_Augusto.pdf">Baixar PDF ↓</a></div>
+<a class="btn" href="mailto:victormatos.enge@gmail.com">victormatos.enge@gmail.com</a> <a class="btn o" href="tel:+5527999122607">(27) 99912-2607</a> <a class="btn o" href="https://linkedin.com/in/victor-augusto-0032aa34a">LinkedIn ↗</a> <a class="btn o" href="https://github.com/victorau7">GitHub ↗</a>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Victor Augusto de Lima Matos</span><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+<script>
+var q=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var m=document.getElementById('mq');m.innerHTML+=m.innerHTML;
+function pick(btns,attr,items,key){btns.forEach(function(b){b.onclick=function(){btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});items.forEach(function(i){i.hidden=!key(b,i)})}})}
+pick(q('[data-f]'),'f',q('[data-c]'),function(b,i){return b.dataset.f==='all'||i.dataset.c===b.dataset.f});
+pick(q('[data-t]'),'t',q('[data-p]'),function(b,i){return i.dataset.p===b.dataset.t});
+</script>
+</body>
+</html>
